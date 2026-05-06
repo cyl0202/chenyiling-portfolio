@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陈艺灵 | 个人学术主页</title>
+    <!-- 引入图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+
+        /* 全局样式 - 高级深色主题 */
+        body {
+            background: linear-gradient(135deg, #1a1c20 0%, #2d3035 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+
+        /* 容器居中 */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* 头部个人信息区域 */
+        .header {
+            text-align: center;
+            padding: 4rem 0;
+            animation: fadeIn 1s ease;
+        }
+
+        .name {
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: linear-gradient(90deg, #4fc3f7, #81c784);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+
+        .info {
+            font-size: 1.2rem;
+            color: #b0b0b0;
+            margin-bottom: 0.3rem;
+        }
+
+        /* 课程区域标题 */
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #4fc3f7, #81c784);
+            display: block;
+            margin: 0.8rem auto;
+            border-radius: 3px;
+        }
+
+        /* 课程卡片网格 - 高级响应式布局 */
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        /* 课程卡片样式 */
+        .course-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            text-decoration: none;
+            color: white;
+        }
+
+        .course-card:hover {
+            transform: translateY(-8px);
+            border-color: #4fc3f7;
+            box-shadow: 0 10px 30px rgba(79, 195, 247, 0.2);
+        }
+
+        .course-icon {
+            font-size: 2.5rem;
+            background: linear-gradient(90deg, #4fc3f7, #81c784);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+
+        .course-title {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+        }
+
+        .course-desc {
+            color: #cccccc;
+            font-size: 0.95rem;
+        }
+
+        /* 动画效果 */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 底部版权 */
+        .footer {
+            text-align: center;
+            padding: 3rem 0;
+            color: #888;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 个人信息头部 -->
+        <div class="header">
+            <h1 class="name">陈艺灵</h1>
+            <p class="info">广东科学技术职业学院</p>
+            <p class="info">商学院 | 商务数据分析与应用专业</p>
+        </div>
+
+        <!-- 课程模块 -->
+        <h2 class="section-title">我的课程</h2>
+        <div class="courses-grid">
+            <!-- 课程1 -->
+            <a href="python.html" class="course-card">
+                <div class="course-icon"><i class="fa-brands fa-python"></i></div>
+                <h3 class="course-title">Python基础</h3>
+                <p class="course-desc">Python语法基础、数据类型、函数、文件操作、程序设计思维</p>
+            </a>
+
+            <!-- 课程2 -->
+            <a href="data-analysis.html" class="course-card">
+                <div class="course-icon"><i class="fa-solid fa-chart-line"></i></div>
+                <h3 class="course-title">数据分析技术</h3>
+                <p class="course-desc">数据清洗、可视化分析、统计建模、Pandas/Numpy实战</p>
+            </a>
+
+            <!-- 课程3 -->
+            <a href="data-collection.html" class="course-card">
+                <div class="course-icon"><i class="fa-solid fa-database"></i></div>
+                <h3 class="course-title">数据采集与处理</h3>
+                <p class="course-desc">网络数据采集、数据预处理、多源数据整合、数据质量管控</p>
+            </a>
+
+            <!-- 课程4 -->
+            <a href="supply-chain.html" class="course-card">
+                <div class="course-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                <h3 class="course-title">供应链数据分析</h3>
+                <p class="course-desc">供应链数据建模、库存分析、需求预测、物流数据决策应用</p>
+            </a>
+
+            <!-- 课程5 -->
+            <a href="database.html" class="course-card">
+                <div class="course-icon"><i class="fa-solid fa-table"></i></div>
+                <h3 class="course-title">数据库原理与应用</h3>
+                <p class="course-desc">SQL语言、数据库设计、数据存储、事务管理、企业数据库应用</p>
+            </a>
+        </div>
+
+        <!-- 底部 -->
+        <div class="footer">
+            <p>© 2025 陈艺灵 | 商务数据分析与应用专业</p>
+        </div>
+    </div>
+</body>
+</html> 
